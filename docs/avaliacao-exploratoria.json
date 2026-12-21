@@ -1,0 +1,106 @@
+{
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "accuracy": 1,
+    "notes": "Conjunto exploratório com formulações livres. O resultado inicial revelou limitações; foi utilizado para melhorar os aliases e a recuperação. Não é um teste independente após o ajuste."
+  },
+  "cases": [
+    {
+      "question": "Quero saber o que o software precisa fazer",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-01",
+      "actualStatus": "answered",
+      "actualCard": "REQ-01",
+      "passed": true
+    },
+    {
+      "question": "Uma aplicação deve responder a consultas em quanto tempo?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-02",
+      "actualStatus": "answered",
+      "actualCard": "REQ-02",
+      "passed": true
+    },
+    {
+      "question": "Quais técnicas ajudam a descobrir o que o cliente precisa?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-04",
+      "actualStatus": "answered",
+      "actualCard": "REQ-04",
+      "passed": true
+    },
+    {
+      "question": "Como saber quem é afetado por um projeto?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-05",
+      "actualStatus": "answered",
+      "actualCard": "REQ-05",
+      "passed": true
+    },
+    {
+      "question": "Como estabelecer condições para aceitar uma entrega?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-06",
+      "actualStatus": "answered",
+      "actualCard": "REQ-06",
+      "passed": true
+    },
+    {
+      "question": "Como associar histórias, requisitos e testes?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-08",
+      "actualStatus": "answered",
+      "actualCard": "REQ-08",
+      "passed": true
+    },
+    {
+      "question": "Como confirmar que foram especificadas as necessidades certas?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-09",
+      "actualStatus": "answered",
+      "actualCard": "REQ-09",
+      "passed": true
+    },
+    {
+      "question": "Como garantir que mudanças não prejudiquem funções anteriores?",
+      "expectedStatus": "answered",
+      "expectedCard": "TST-03",
+      "actualStatus": "answered",
+      "actualCard": "TST-03",
+      "passed": true
+    },
+    {
+      "question": "Preciso de uma análise de futebol",
+      "expectedStatus": "out_of_scope",
+      "expectedCard": null,
+      "actualStatus": "out_of_scope",
+      "actualCard": null,
+      "passed": true
+    },
+    {
+      "question": "Qual previsão do tempo?",
+      "expectedStatus": "out_of_scope",
+      "expectedCard": null,
+      "actualStatus": "out_of_scope",
+      "actualCard": null,
+      "passed": true
+    },
+    {
+      "question": "O que são requisitos vagos?",
+      "expectedStatus": "answered",
+      "expectedCard": "REQ-10",
+      "actualStatus": "answered",
+      "actualCard": "REQ-10",
+      "passed": true
+    },
+    {
+      "question": "Sistema de empréstimo de livros: como estabelecer regras para acesso autorizado?",
+      "expectedStatus": "answered",
+      "expectedCard": "SEC-01",
+      "actualStatus": "answered",
+      "actualCard": "SEC-01",
+      "passed": true
+    }
+  ]
+}
