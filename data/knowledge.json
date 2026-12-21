@@ -1,0 +1,443 @@
+{
+  "name": "OrientaReq",
+  "version": "1.0.0",
+  "language": "pt-BR",
+  "updated": "2026-12-21",
+  "sources": [
+    {
+      "id": "F1",
+      "title": "IREB — CPRE Online Glossary",
+      "url": "https://cpre.ireb.org/en/downloads-and-resources/glossary",
+      "reason": "Glossário de referência em Engenharia de Requisitos."
+    },
+    {
+      "id": "F2",
+      "title": "ISTQB — Glossário de testes: teste de aceitação",
+      "url": "https://glossary.istqb.org/en_US/term/acceptance-testing",
+      "reason": "Terminologia de testes de software."
+    },
+    {
+      "id": "F3",
+      "title": "ISTQB — Glossário: partição de equivalência",
+      "url": "https://glossary.istqb.org/en_US/term/equivalence-partition",
+      "reason": "Conceitos de técnicas de teste."
+    },
+    {
+      "id": "F4",
+      "title": "ISTQB — Glossário: teste de regressão",
+      "url": "https://glossary.istqb.org/pt_BR/term/teste-de-regressao",
+      "reason": "Referência de teste de regressão."
+    },
+    {
+      "id": "F5",
+      "title": "OWASP — Application Security Verification Standard",
+      "url": "https://asvs.owasp.org/",
+      "reason": "Referência pública para requisitos verificáveis de segurança."
+    }
+  ],
+  "cards": [
+    {
+      "id": "REQ-01",
+      "title": "Requisitos funcionais",
+      "topic": "Requisitos",
+      "keywords": [
+        "requisito funcional",
+        "rf",
+        "funcionalidade",
+        "funcoes",
+        "funcao",
+        "comportamento",
+        "o que sistema faz",
+        "exemplo funcional",
+        "funcionais",
+        "capacidade sistema",
+        "acao observavel",
+        "comportamento esperado",
+        "software deve fazer",
+        "servico oferecido",
+        "o que precisa fazer",
+        "funcionalidade",
+        "software precisa fazer",
+        "sistema precisa fazer",
+        "software deve oferecer"
+      ],
+      "answer": "Um requisito funcional descreve uma capacidade observável que o sistema precisa oferecer: o que acontece quando uma pessoa ou outro sistema executa determinada ação.",
+      "example": "RF-01: o sistema deve permitir cadastrar uma tarefa com título e prazo.",
+      "next": "Identifique o ator, a ação, as entradas e o resultado esperado; depois defina como comprovar o comportamento.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-02",
+      "title": "Requisitos de qualidade (não funcionais)",
+      "topic": "Requisitos",
+      "keywords": [
+        "requisito nao funcional",
+        "rnf",
+        "nao funcionais",
+        "desempenho",
+        "performance",
+        "usabilidade",
+        "disponibilidade",
+        "latencia",
+        "tempo resposta",
+        "qualidade",
+        "seguranca",
+        "definir latencia",
+        "latencia esperada",
+        "tempo resposta esperado",
+        "responder consultas",
+        "quanto tempo responder",
+        "medir tempo",
+        "velocidade sistema",
+        "carga simultanea",
+        "tempo consulta",
+        "atributo qualidade",
+        "limite desempenho"
+      ],
+      "answer": "Um requisito de qualidade estabelece uma propriedade desejada do software, como desempenho, usabilidade ou disponibilidade. Para ser verificável, precisa de condições e uma medida observável. Nem todo requisito não funcional é de qualidade: também existem restrições.",
+      "example": "RNF-01: para até 100 usuários simultâneos, 95% das consultas devem terminar em até 2 segundos. É uma meta fictícia para fins didáticos.",
+      "next": "Defina o atributo, o cenário, a métrica, o limite e o método de medição.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-03",
+      "title": "Funcional versus não funcional",
+      "topic": "Requisitos",
+      "keywords": [
+        "diferenca funcional nao funcional",
+        "comparar rf rnf",
+        "diferenciar funcionais nao funcionais",
+        "rf rnf",
+        "qual a diferenca requisito funcional e nao funcional",
+        "diferenca funcionalidades qualidade",
+        "comportamento e propriedade",
+        "servico e desempenho"
+      ],
+      "answer": "Requisitos funcionais especificam serviços ou comportamentos. Requisitos de qualidade especificam propriedades verificáveis desses serviços; restrições também podem limitar a solução. As categorias são complementares.",
+      "example": "Em uma biblioteca fictícia, emprestar um livro é uma funcionalidade; responder a uma consulta em até dois segundos sob certa carga é uma meta de qualidade.",
+      "next": "Classifique cada requisito pela intenção: comportamento que será oferecido ou propriedade/restrição que deve ser respeitada.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-04",
+      "title": "Elicitação de requisitos",
+      "topic": "Requisitos",
+      "keywords": [
+        "elicitacao",
+        "levantamento requisitos",
+        "coletar requisitos",
+        "entrevistas",
+        "questionario",
+        "workshop",
+        "observacao",
+        "partes interessadas",
+        "descobrir requisitos",
+        "levantar requisitos",
+        "levantar necessidade",
+        "entrevistar clientes",
+        "coleta requisitos",
+        "descoberta necessidades",
+        "descobrir necessidades cliente",
+        "necessidade cliente",
+        "tecnica entrevista",
+        "conversar cliente",
+        "entender necessidade",
+        "descobrir necessidade usuario",
+        "tecnicas descoberta"
+      ],
+      "answer": "Elicitação é descobrir e consolidar necessidades a partir de fontes como pessoas, processos e documentos. Entrevistas, observação e oficinas são técnicas possíveis; escolha conforme o contexto.",
+      "example": "Para um sistema de biblioteca, entreviste estudantes e funcionários sobre empréstimos, reservas e problemas atuais.",
+      "next": "Identifique interessados, prepare perguntas abertas, registre necessidades e confirme o entendimento com os participantes.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-05",
+      "title": "Stakeholders e contexto",
+      "topic": "Requisitos",
+      "keywords": [
+        "stakeholder",
+        "stakeholders",
+        "parte interessada",
+        "interessados",
+        "atores",
+        "usuario final",
+        "quem entrevistar",
+        "pessoas afetadas projeto",
+        "grupos impactados",
+        "quem afetado",
+        "interessados projeto",
+        "quem influencia"
+      ],
+      "answer": "Stakeholders são pessoas ou grupos que influenciam o sistema ou são afetados por ele. Identificar perspectivas ajuda a descobrir necessidades divergentes e evitar decisões baseadas em uma visão única.",
+      "example": "Em um portal acadêmico, alunos, professores, secretaria e administração têm diferentes expectativas.",
+      "next": "Monte uma lista de interessados, necessidades, influência e responsabilidades; procure lacunas de representação.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-06",
+      "title": "Critérios de aceitação",
+      "topic": "Requisitos",
+      "keywords": [
+        "criterio aceitacao",
+        "criterios aceitacao",
+        "condicao aceitacao",
+        "aceite",
+        "given when then",
+        "dado quando entao",
+        "gherkin",
+        "condicoes aceitar entrega",
+        "condicoes de aceite",
+        "aceitar entrega",
+        "condicoes aprovacao",
+        "criterio verificavel"
+      ],
+      "answer": "Critérios de aceitação são condições claras que permitem avaliar se um item entregue satisfaz o que foi acordado. Inclua cenários relevantes, inclusive alternativas e falhas.",
+      "example": "Dado que há um livro disponível, quando o estudante solicitar empréstimo válido, então o sistema registra o empréstimo e exibe a data de devolução.",
+      "next": "Escreva cenários verificáveis e revise-os com o interessado antes da implementação.",
+      "sourceIds": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "REQ-07",
+      "title": "Histórias de usuário",
+      "topic": "Requisitos",
+      "keywords": [
+        "historia usuario",
+        "user story",
+        "historias usuario",
+        "como usuario",
+        "quero para",
+        "backlog",
+        "expressar necessidade usuario",
+        "perfil objetivo beneficio",
+        "item backlog historia"
+      ],
+      "answer": "Uma história de usuário expressa uma necessidade pela perspectiva da pessoa que se beneficia. Um formato possível é: como [perfil], quero [objetivo], para [benefício]. Converse sobre detalhes e complemente com critérios de aceitação.",
+      "example": "Como estudante, quero consultar a disponibilidade de livros para planejar meu empréstimo.",
+      "next": "Registre o objetivo e o benefício; refine a história e seus critérios com a equipe.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-08",
+      "title": "Rastreabilidade",
+      "topic": "Gestão",
+      "keywords": [
+        "rastreabilidade",
+        "traceability",
+        "matriz rastreabilidade",
+        "ligar requisito teste",
+        "rastrear requisitos",
+        "impacto mudanca",
+        "rtm",
+        "associar requisitos testes",
+        "relacionar artefatos",
+        "ligar historias requisitos testes",
+        "vincular requisito teste",
+        "cobertura teste requisito"
+      ],
+      "answer": "Rastreabilidade relaciona requisitos às suas origens e aos artefatos que os implementam ou verificam. Isso ajuda a investigar cobertura, dependências e mudanças.",
+      "example": "REQ-01 → história HU-01 → componente Cadastro → caso de teste CT-01. Esses identificadores são fictícios.",
+      "next": "Crie uma matriz com identificadores, origem, implementação, teste e estado; mantenha os vínculos atualizados.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-09",
+      "title": "Validação e verificação",
+      "topic": "Qualidade",
+      "keywords": [
+        "validacao",
+        "verificacao",
+        "validar requisito",
+        "verificar requisito",
+        "diferenca validacao verificacao",
+        "validar verificar",
+        "conformidade",
+        "validar verificar requisitos",
+        "necessidades certas",
+        "confirmar necessidades",
+        "validar entendimento",
+        "especificacao correta",
+        "atender necessidades"
+      ],
+      "answer": "Validação verifica se as necessidades reais dos interessados foram representadas. Verificação examina se um artefato ou implementação satisfaz condições especificadas. As duas atividades têm propósitos distintos e complementares.",
+      "example": "Valide com a biblioteca se reservar livros resolve a necessidade; verifique se a reserva atende às condições escritas.",
+      "next": "Revise requisitos com interessados, procure ambiguidades e defina testes ou inspeções que demonstrem conformidade.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "title": "Requisitos claros e testáveis",
+      "topic": "Qualidade",
+      "keywords": [
+        "requisito ambiguo",
+        "ambiguidade",
+        "testavel",
+        "testabilidade",
+        "requisito vago",
+        "especificacao clara",
+        "melhorar requisito",
+        "rapido facil",
+        "requisito bem escrito",
+        "evitar ambiguidade",
+        "ambiguidade requisitos",
+        "requisito ambiguo",
+        "reduzir ambiguidades",
+        "requisitos vagos",
+        "termos subjetivos",
+        "escrita requisito",
+        "requisito pouco claro",
+        "linguagem mensuravel",
+        "corrigir especificacao"
+      ],
+      "answer": "Requisitos vagos dificultam implementação e avaliação. Prefira linguagem concreta, sem termos subjetivos sem definição, e critérios verificáveis. A qualidade adequada depende do contexto.",
+      "example": "Em vez de “o aplicativo deve ser rápido”, use uma meta mensurável com cenário de carga e forma de verificação.",
+      "next": "Procure termos vagos, identifique medidas observáveis e confirme as condições com as pessoas interessadas.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "title": "Mudanças e priorização",
+      "topic": "Gestão",
+      "keywords": [
+        "priorizacao",
+        "priorizar requisitos",
+        "mudanca requisito",
+        "alteracao escopo",
+        "controle mudancas",
+        "mudancas backlog",
+        "moscow",
+        "prioridade",
+        "analisar impacto",
+        "pedido mudanca",
+        "avaliar prioridade",
+        "alteracao backlog"
+      ],
+      "answer": "A gestão de requisitos registra mudanças e analisa suas consequências em valor, risco, dependências, esforço e testes. Priorização é uma decisão compartilhada, não apenas uma classificação automática.",
+      "example": "Se a biblioteca solicitar renovação de empréstimos, avalie regras, impacto em reservas e testes antes de alterar o backlog.",
+      "next": "Registre o pedido, avalie impactos, obtenha decisão da equipe responsável e atualize requisitos e rastreabilidade.",
+      "sourceIds": [
+        "F1"
+      ]
+    },
+    {
+      "id": "TST-01",
+      "title": "Teste de aceitação",
+      "topic": "Testes",
+      "keywords": [
+        "teste aceitacao",
+        "testes aceitacao",
+        "uat",
+        "usuario aceita",
+        "validar entrega",
+        "aceitacao sistema",
+        "aprovar sistema",
+        "verificar aceitacao",
+        "decidir entrega"
+      ],
+      "answer": "Teste de aceitação avalia se o sistema satisfaz condições de aceite estabelecidas. Frequentemente inclui cenários de uso que ajudam os responsáveis a decidir sobre a entrega.",
+      "example": "No sistema de biblioteca, execute um cenário de empréstimo válido e confira o comprovante e a data de retorno.",
+      "next": "Relacione cenários aos critérios de aceitação e registre resultados e divergências.",
+      "sourceIds": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "TST-02",
+      "title": "Partição de equivalência",
+      "topic": "Testes",
+      "keywords": [
+        "particao equivalencia",
+        "classe equivalencia",
+        "classes equivalentes",
+        "teste de entrada",
+        "valores invalidos",
+        "tecnica caixa preta",
+        "grupos de entradas",
+        "faixas validas invalidas",
+        "valores permitidos",
+        "selecionar representantes"
+      ],
+      "answer": "Partições de equivalência agrupam entradas que, conforme a especificação, devem receber tratamento equivalente. Testar representantes dos grupos reduz repetição sem garantir que todos os defeitos serão encontrados.",
+      "example": "Para uma quantidade permitida de 1 a 5 livros, considere valores abaixo da faixa, dentro dela e acima dela; teste representantes.",
+      "next": "Defina faixas válidas e inválidas, selecione entradas representativas e explicite o resultado esperado.",
+      "sourceIds": [
+        "F3"
+      ]
+    },
+    {
+      "id": "TST-03",
+      "title": "Teste de regressão",
+      "topic": "Testes",
+      "keywords": [
+        "teste regressao",
+        "regressao",
+        "apos mudanca",
+        "funcionalidade antiga",
+        "quebrou outras funcoes",
+        "retetar",
+        "retestar",
+        "funcoes anteriores",
+        "funcionalidades existentes",
+        "efeitos mudanca",
+        "quebrar funcao existente",
+        "modificacao codigo",
+        "mudanca afeta funcionalidade"
+      ],
+      "answer": "Testes de regressão procuram efeitos indesejados de mudanças em funcionalidades que já existiam. É útil relacionar a mudança aos fluxos afetados e priorizar testes conforme risco.",
+      "example": "Após alterar a renovação de livros, repita testes de empréstimo, devolução e reserva para conferir comportamentos existentes.",
+      "next": "Identifique áreas impactadas, execute casos relevantes e registre resultados comparáveis.",
+      "sourceIds": [
+        "F4"
+      ]
+    },
+    {
+      "id": "SEC-01",
+      "title": "Requisitos de segurança verificáveis",
+      "topic": "Qualidade",
+      "keywords": [
+        "requisito seguranca",
+        "seguranca aplicacao",
+        "seguranca software",
+        "asvs",
+        "controle acesso",
+        "autorizacao",
+        "privacidade",
+        "autenticacao",
+        "acesso autorizado",
+        "permissao usuario",
+        "papel acesso",
+        "regras acesso",
+        "negar acesso",
+        "recursos protegidos"
+      ],
+      "answer": "Requisitos de segurança devem deixar explícitos os controles e como avaliá-los. O OWASP ASVS oferece uma referência de requisitos para aplicações web; a adoção depende do contexto e dos riscos.",
+      "example": "Somente quem possui a permissão definida pode consultar um registro administrativo; se não tiver autorização, o acesso deve ser negado.",
+      "next": "Defina papéis, recursos protegidos e condições de acesso; escreva testes positivos e negativos em ambiente próprio e autorizado.",
+      "sourceIds": [
+        "F5",
+        "F1"
+      ]
+    }
+  ]
+}
