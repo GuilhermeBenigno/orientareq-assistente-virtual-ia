@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b36">
+  <title>OrientaReq — Assistente de requisitos</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="OrientaReq, início"><span class="brand-mark" aria-hidden="true">O<span>R</span></span><span><strong>OrientaReq</strong><small>Engenharia de Software</small></span></a>
+    <div class="top-actions"><span class="status" id="mode"><i></i> Conectando à base</span><button id="clear" class="secondary">Nova conversa</button></div>
+  </header>
+  <main class="workspace">
+    <aside class="sidebar" aria-label="Temas da base">
+      <div class="side-heading"><h2>Base de conhecimento</h2><p id="base-count">Carregando cartões…</p></div>
+      <nav id="topics"></nav>
+      <div class="privacy-note"><span class="tiny-icon">✓</span><div><strong>Conversa local</strong><p>Use exemplos fictícios. Não envie dados pessoais.</p></div></div>
+    </aside>
+    <section class="conversation" aria-label="Conversa com OrientaReq">
+      <div class="conversation-heading"><div class="assistant-icon" aria-hidden="true">OR</div><div><h1>Assistente de requisitos</h1><p>Respostas com referências da base selecionada.</p></div></div>
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div class="composer-wrap">
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="question">Sua pergunta</label>
+          <textarea id="question" placeholder="Pergunte sobre requisitos, testes ou qualidade..." maxlength="1000" rows="2" required></textarea>
+          <div class="compose-bottom"><span id="hint">Enter para enviar · Shift + Enter para nova linha</span><button type="submit" id="send" class="primary">Enviar <span aria-hidden="true">↗</span></button></div>
+        </form>
+        <p class="disclaimer">Protótipo educacional. Confira as fontes antes de aplicar requisitos a um projeto real.</p>
+      </div>
+    </section>
+    <aside class="evidence" aria-label="Referências utilizadas">
+      <div class="side-heading"><h2>Evidências</h2><p>Fontes da resposta mais recente.</p></div>
+      <div id="evidence-list" class="evidence-list"><div class="empty-evidence"><strong>Suas fontes aparecem aqui.</strong><p>Faça uma pergunta para consultar informações da base.</p></div></div>
+      <details class="catalog"><summary>Referências da base</summary><div id="all-sources"></div></details>
+    </aside>
+  </main>
+</body>
+</html>
